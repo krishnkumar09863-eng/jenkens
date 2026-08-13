@@ -1,0 +1,7 @@
+k=10
+if (( $k <= 100 ))
+then
+echo "correct"
+else
+echo "not"
+fi
